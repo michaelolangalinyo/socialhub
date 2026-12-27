@@ -1,0 +1,5 @@
+[functions.platform-connection]
+verify_jwt = true
+
+[functions.platform-data]
+verify_jwt = true

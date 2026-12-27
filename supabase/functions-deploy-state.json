@@ -1,0 +1,13 @@
+{
+  "projectId": "73967670",
+  "functions": {
+    "platform-connection": {
+      "hasChanged": false,
+      "hash": "d61415d90cc5165f811bd62f7961568f07fffe207261d89b2b587c86a0b72f0e"
+    },
+    "platform-data": {
+      "hasChanged": false,
+      "hash": "43a394b5a624195986b08c1d8e7bd49a6f9d338bf1fef6101d5aa7d275bdd548"
+    }
+  }
+}
